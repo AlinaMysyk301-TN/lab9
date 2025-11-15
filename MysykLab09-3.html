@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>ЛР 9, Завдання 3: Класи Menu та Small</title>
+    
+    <style>
+        body {
+            font-family: Verdana, sans-serif;
+            margin: 20px;
+            background-color: #e0f7fa;
+            color: #333;
+        }
+
+        /* Клас для елементів меню (.menu) */
+        .menu {
+            font-size: 14px;
+            font-weight: bold;
+            color: #00838f; /* Бірюзовий */
+            margin-right: 20px;
+            padding: 5px 10px;
+            border: 1px solid #4db6ac;
+            border-radius: 3px;
+            text-decoration: none; /* Прибрати підкреслення у посилань */
+            display: inline-block; /* Для красивого розташування */
+            transition: background-color 0.3s;
+        }
+        .menu:hover {
+            background-color: #4db6ac;
+            color: white;
+        }
+
+        /* Клас для невеликих інформаційних повідомлень (.small) */
+        .small {
+            font-size: 10px; /* Дуже маленький шрифт */
+            color: #5d4037; /* Коричневий */
+            font-style: italic;
+            display: block; /* Забезпечити, що це буде окремим блоком */
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #006064;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Використання класів Menu та Small</h1>
+
+    <nav style="text-align: center; margin-bottom: 30px;">
+        <a href="#" class="menu">Головна</a>
+        <a href="#" class="menu">Про нас</a>
+        <a href="#" class="menu">Контакти</a>
+        <a href="#" class="menu">Продукти</a>
+    </nav>
+
+    <h2>Зміст сторінки</h2>
+    <p>Тут розташований основний інформаційний вміст документа. Основний текст не має жодного зі спеціальних класів і використовує базові стилі.</p>
+    
+    <p>Для швидкого переходу між розділами використовуйте елементи меню, оформлені за допомогою класу **`menu`**.</p>
+    
+    <footer>
+        <span class="small">
+            2025. Розроблено Мисик Аліною, 301-ТН.
+        </span>
+        <span class="small">
+            Адреса поточної сторінки: file://D:/web-prog/MysykLab09-3.html
+        </span>
+    </footer>
+
+</body>
+</html>
